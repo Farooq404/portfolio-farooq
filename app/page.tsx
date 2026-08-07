@@ -298,7 +298,7 @@ export default function Home() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             
             {/* Project 1 */}
             <motion.div
@@ -378,6 +378,47 @@ export default function Home() {
               
               {/* Hover Glow Effect */}
               <div className="absolute -bottom-2 -right-2 w-32 h-32 bg-pink-500/20 blur-[50px] group-hover:bg-pink-500/40 transition-colors duration-500"></div>
+            </motion.div>
+
+            {/* Project 3 */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
+              className="group relative rounded-2xl bg-white/[0.02] border border-white/10 p-6 overflow-hidden hover:bg-white/[0.04] transition-colors duration-500"
+            >
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              
+              <div className="relative z-10 flex flex-col h-full">
+                <div className="flex justify-between items-start mb-6">
+                  <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center border border-blue-500/30">
+                    <span className="font-bold text-blue-400">IM</span>
+                  </div>
+                  <Link
+                    href="https://sharinganinnomind.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-all duration-300 transform group-hover:scale-110"
+                  >
+                    <ExternalLinkIcon className="w-5 h-5" />
+                  </Link>
+                </div>
+                
+                <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-blue-400 transition-colors duration-300">Inno Minds Spin Round</h3>
+                <p className="text-gray-400 flex-grow mb-8">
+                  Anime-inspired live quiz event system. Features a host control panel for team registration & rounds setup, and a stage dashboard with difficulty wheels and audio-visual cues.
+                </p>
+                
+                <div className="flex flex-wrap gap-2 mt-auto">
+                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">HTML5</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Vanilla CSS</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">JavaScript</span>
+                </div>
+              </div>
+              
+              {/* Hover Glow Effect */}
+              <div className="absolute -bottom-2 -right-2 w-32 h-32 bg-blue-500/20 blur-[50px] group-hover:bg-blue-500/40 transition-colors duration-500"></div>
             </motion.div>
 
           </div>
