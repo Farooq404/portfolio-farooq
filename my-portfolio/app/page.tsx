@@ -112,7 +112,6 @@ const projects = [
     category: "Entertainment",
     description: "A private theatre booking website for birthdays, parties, and special occasions.",
     website: "https://bingeheaven.in",
-    source: null,
     stack: ["Next.js", "Tailwind CSS"],
     color: "text-violet-400",
     titleHover: "group-hover:text-violet-400",
@@ -125,7 +124,6 @@ const projects = [
     category: "Local business",
     description: "A website for a Kurnool computer shop offering repairs, hardware, and custom builds.",
     website: "https://almadhinacomputers.vercel.app/",
-    source: null,
     stack: ["Next.js", "Tailwind CSS"],
     color: "text-pink-400",
     titleHover: "group-hover:text-pink-400",
@@ -138,7 +136,6 @@ const projects = [
     category: "Smart home",
     description: "A smart home presentation site covering automation, lighting, comfort, security, and Wi-Fi solutions.",
     website: "https://saitech-nine.vercel.app/",
-    source: "https://github.com/Farooq404/saitech",
     stack: ["Next.js", "TypeScript", "Tailwind CSS"],
     color: "text-cyan-400",
     titleHover: "group-hover:text-cyan-400",
@@ -150,8 +147,7 @@ const projects = [
     initials: "SK",
     category: "Office technology",
     description: "A Kyocera printer and photocopier services website with product discovery and contact information.",
-    website: null,
-    source: "https://github.com/Farooq404/Saitech-Kyocera",
+    website: "https://saitechkyocera.vercel.app/",
     stack: ["Next.js", "TypeScript", "Tailwind CSS"],
     color: "text-amber-400",
     titleHover: "group-hover:text-amber-400",
@@ -164,7 +160,6 @@ const projects = [
     category: "Education",
     description: "A group website for two ITIs and Talent School, with campus pages, admissions information, and a content management demo.",
     website: "https://college-beta-ashy.vercel.app/",
-    source: "https://github.com/Farooq404/college",
     stack: ["React", "Vite", "CMS"],
     color: "text-emerald-400",
     titleHover: "group-hover:text-emerald-400",
@@ -397,16 +392,9 @@ export default function Home() {
                   ))}
                 </div>
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-white/10 pt-5 text-sm font-semibold">
-                  {project.website && (
-                    <Link href={project.website} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${project.color} hover:text-white`}>
-                      View website <ExternalLinkIcon className="h-4 w-4" />
-                    </Link>
-                  )}
-                  {project.source && (
-                    <Link href={project.source} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-gray-300 hover:text-white">
-                      View source <GithubIcon className="h-4 w-4" />
-                    </Link>
-                  )}
+                  <Link href={project.website} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${project.color} hover:text-white`}>
+                    View website <ExternalLinkIcon className="h-4 w-4" />
+                  </Link>
                 </div>
               </motion.article>
             ))}
