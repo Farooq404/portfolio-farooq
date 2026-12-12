@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -104,6 +105,74 @@ const skillsData = [
   { name: "Git", icon: GitLogo, color: "hover:border-orange-500/50 hover:shadow-[0_0_30px_rgba(249,115,22,0.2)]", iconColor: "text-orange-500" },
 ];
 
+const projects = [
+  {
+    name: "Binge Heaven",
+    initials: "BH",
+    category: "Entertainment",
+    description: "A private theatre booking website for birthdays, parties, and special occasions.",
+    website: "https://bingeheaven.in",
+    source: null,
+    stack: ["Next.js", "Tailwind CSS"],
+    color: "text-violet-400",
+    titleHover: "group-hover:text-violet-400",
+    iconStyle: "bg-violet-500/20 border-violet-500/30",
+    hoverStyle: "hover:border-violet-500/40",
+  },
+  {
+    name: "Al-Madina Computers",
+    initials: "AC",
+    category: "Local business",
+    description: "A website for a Kurnool computer shop offering repairs, hardware, and custom builds.",
+    website: "https://almadhinacomputers.vercel.app/",
+    source: null,
+    stack: ["Next.js", "Tailwind CSS"],
+    color: "text-pink-400",
+    titleHover: "group-hover:text-pink-400",
+    iconStyle: "bg-pink-500/20 border-pink-500/30",
+    hoverStyle: "hover:border-pink-500/40",
+  },
+  {
+    name: "SaiTech",
+    initials: "ST",
+    category: "Smart home",
+    description: "A smart home presentation site covering automation, lighting, comfort, security, and Wi-Fi solutions.",
+    website: "https://saitech-nine.vercel.app/",
+    source: "https://github.com/Farooq404/saitech",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    color: "text-cyan-400",
+    titleHover: "group-hover:text-cyan-400",
+    iconStyle: "bg-cyan-500/20 border-cyan-500/30",
+    hoverStyle: "hover:border-cyan-500/40",
+  },
+  {
+    name: "Saitech Kyocera Services",
+    initials: "SK",
+    category: "Office technology",
+    description: "A Kyocera printer and photocopier services website with product discovery and contact information.",
+    website: null,
+    source: "https://github.com/Farooq404/Saitech-Kyocera",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    color: "text-amber-400",
+    titleHover: "group-hover:text-amber-400",
+    iconStyle: "bg-amber-500/20 border-amber-500/30",
+    hoverStyle: "hover:border-amber-500/40",
+  },
+  {
+    name: "Krishnaveni Group of Institutions",
+    initials: "KG",
+    category: "Education",
+    description: "A group website for two ITIs and Talent School, with campus pages, admissions information, and a content management demo.",
+    website: "https://college-beta-ashy.vercel.app/",
+    source: "https://github.com/Farooq404/college",
+    stack: ["React", "Vite", "CMS"],
+    color: "text-emerald-400",
+    titleHover: "group-hover:text-emerald-400",
+    iconStyle: "bg-emerald-500/20 border-emerald-500/30",
+    hoverStyle: "hover:border-emerald-500/40",
+  },
+];
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground selection:bg-primary-500/30">
@@ -123,7 +192,7 @@ export default function Home() {
               transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
               className="text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight mb-4 text-left w-full"
             >
-              Hi, I'm <span className="gradient-text">Farooq</span>
+              Hi, I&apos;m <span className="gradient-text">Farooq</span>
             </motion.h1>
 
             <motion.p
@@ -148,7 +217,7 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="px-8 py-4 rounded-full bg-white text-black font-bold hover:bg-gray-200 transition-colors duration-300 flex items-center gap-2"
               >
-                Let's Talk
+                Let&apos;s Talk
               </Link>
               
               <Link
@@ -186,8 +255,10 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-br from-violet-500 to-pink-500 rounded-3xl p-[1px] shadow-2xl">
                 {/* Inner image container */}
                 <div className="relative w-full h-full bg-[#0a0a0a] rounded-[23px] overflow-hidden flex items-center justify-center">
-                  <img
+                  <Image
                     src="/images/farooq.png"
+                    width={400}
+                    height={400}
                     alt="Farooq Portrait"
                     className="w-full h-full object-cover object-center"
                   />
@@ -234,11 +305,11 @@ export default function Home() {
             </h2>
             
             <p className="text-gray-400 text-lg leading-relaxed">
-              I'm Farooq, a freelance web developer based in Kurnool, Andhra Pradesh, India. I specialize in building modern, fast, and scalable digital experiences for local businesses.
+              I&apos;m Farooq, a freelance web developer based in Kurnool, Andhra Pradesh, India. I specialize in building modern, fast, and scalable digital experiences for local businesses.
             </p>
             
             <p className="text-gray-400 text-lg leading-relaxed">
-              My approach is simple but effective: I analyze what's already working for similar businesses in your industry, strip away the bloated legacy code, and rebuild it cleaner, faster, and tailored to your specific needs using Next.js.
+              My approach is simple but effective: I analyze what&apos;s already working for similar businesses in your industry, strip away the bloated legacy code, and rebuild it cleaner, faster, and tailored to your specific needs using Next.js.
             </p>
 
             <div className="pt-4 flex items-center gap-4">
@@ -267,8 +338,8 @@ export default function Home() {
                 <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
               </div>
               <div className="space-y-4 font-mono text-sm">
-                <div className="flex gap-4"><span className="text-pink-500">const</span> <span className="text-white">developer</span> <span className="text-pink-500">=</span> <span className="text-yellow-300">"Farooq"</span><span className="text-gray-500">;</span></div>
-                <div className="flex gap-4"><span className="text-pink-500">const</span> <span className="text-white">location</span> <span className="text-pink-500">=</span> <span className="text-yellow-300">"Kurnool, IN"</span><span className="text-gray-500">;</span></div>
+                <div className="flex gap-4"><span className="text-pink-500">const</span> <span className="text-white">developer</span> <span className="text-pink-500">=</span> <span className="text-yellow-300">&quot;Farooq&quot;</span><span className="text-gray-500">;</span></div>
+                <div className="flex gap-4"><span className="text-pink-500">const</span> <span className="text-white">location</span> <span className="text-pink-500">=</span> <span className="text-yellow-300">&quot;Kurnool, IN&quot;</span><span className="text-gray-500">;</span></div>
                 <div className="flex gap-4 pt-4"><span className="text-violet-400">function</span> <span className="text-blue-400">buildWebsite</span><span className="text-white">()</span> <span className="text-white">{'{'}</span></div>
                 <div className="pl-6 text-gray-400">analyzeCompetitors();</div>
                 <div className="pl-6 text-gray-400">removeLegacyBloat();</div>
@@ -294,133 +365,51 @@ export default function Home() {
               Featured <span className="gradient-text">Projects</span>
             </h2>
             <p className="text-gray-400 text-lg max-w-2xl">
-              A selection of websites built for local businesses. Fast, responsive, and crafted to convert.
+              Selected work across local businesses, smart technology, and education.
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            {/* Project 1 */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
-              className="group relative rounded-2xl bg-white/[0.02] border border-white/10 p-6 overflow-hidden hover:bg-white/[0.04] transition-colors duration-500"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
-              <div className="relative z-10 flex flex-col h-full">
-                <div className="flex justify-between items-start mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-violet-500/20 flex items-center justify-center border border-violet-500/30">
-                    <span className="font-bold text-violet-400">BH</span>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {projects.map((project, index) => (
+              <motion.article
+                key={project.name}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ duration: 0.5, delay: Math.min(index * 0.08, 0.3), ease: "easeOut" }}
+                className={`group flex min-h-[330px] flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors duration-300 hover:bg-white/[0.04] ${project.hoverStyle}`}
+              >
+                <div className="mb-7 flex items-start justify-between gap-4">
+                  <div className={`flex h-12 w-12 items-center justify-center rounded-xl border font-bold ${project.iconStyle} ${project.color}`}>
+                    {project.initials}
                   </div>
-                  <Link
-                    href="https://bingeheaven.in"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-all duration-300 transform group-hover:scale-110"
-                  >
-                    <ExternalLinkIcon className="w-5 h-5" />
-                  </Link>
+                  <span className="pt-1 text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">{project.category}</span>
                 </div>
-                
-                <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-violet-400 transition-colors duration-300">Binge Heaven</h3>
-                <p className="text-gray-400 flex-grow mb-8">
-                  Book Binge Heaven private theatre for birthdays, parties, and special occasions. A dedicated space for celebration.
-                </p>
-                
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Next.js</span>
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Tailwind CSS</span>
+                <h3 className={`mb-3 text-2xl font-bold text-white transition-colors duration-300 ${project.titleHover}`}>
+                  {project.name}
+                </h3>
+                <p className="mb-7 flex-grow leading-relaxed text-gray-400">{project.description}</p>
+                <div className="mb-6 flex flex-wrap gap-2">
+                  {project.stack.map((technology) => (
+                    <span key={technology} className="rounded-full border border-white/5 bg-white/5 px-3 py-1 text-xs text-gray-300">
+                      {technology}
+                    </span>
+                  ))}
                 </div>
-              </div>
-              
-              {/* Hover Glow Effect */}
-              <div className="absolute -bottom-2 -right-2 w-32 h-32 bg-violet-500/20 blur-[50px] group-hover:bg-violet-500/40 transition-colors duration-500"></div>
-            </motion.div>
-
-            {/* Project 2 */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
-              className="group relative rounded-2xl bg-white/[0.02] border border-white/10 p-6 overflow-hidden hover:bg-white/[0.04] transition-colors duration-500"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-pink-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
-              <div className="relative z-10 flex flex-col h-full">
-                <div className="flex justify-between items-start mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-pink-500/20 flex items-center justify-center border border-pink-500/30">
-                    <span className="font-bold text-pink-400">AC</span>
-                  </div>
-                  <Link
-                    href="https://almadhinacomputers.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-all duration-300 transform group-hover:scale-110"
-                  >
-                    <ExternalLinkIcon className="w-5 h-5" />
-                  </Link>
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-white/10 pt-5 text-sm font-semibold">
+                  {project.website && (
+                    <Link href={project.website} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${project.color} hover:text-white`}>
+                      View website <ExternalLinkIcon className="h-4 w-4" />
+                    </Link>
+                  )}
+                  {project.source && (
+                    <Link href={project.source} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-gray-300 hover:text-white">
+                      View source <GithubIcon className="h-4 w-4" />
+                    </Link>
+                  )}
                 </div>
-                
-                <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-pink-400 transition-colors duration-300">Al-Madina Computers</h3>
-                <p className="text-gray-400 flex-grow mb-8">
-                  Windows laptop & desktop specialists in Ashoknagar, Kurnool. Trusted family-run computer shop providing hardware repairs and custom builds.
-                </p>
-                
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Next.js</span>
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Tailwind CSS</span>
-                </div>
-              </div>
-              
-              {/* Hover Glow Effect */}
-              <div className="absolute -bottom-2 -right-2 w-32 h-32 bg-pink-500/20 blur-[50px] group-hover:bg-pink-500/40 transition-colors duration-500"></div>
-            </motion.div>
-
-            {/* Project 3 */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
-              className="group relative rounded-2xl bg-white/[0.02] border border-white/10 p-6 overflow-hidden hover:bg-white/[0.04] transition-colors duration-500"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
-              <div className="relative z-10 flex flex-col h-full">
-                <div className="flex justify-between items-start mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center border border-blue-500/30">
-                    <span className="font-bold text-blue-400">IM</span>
-                  </div>
-                  <Link
-                    href="https://sharinganinnomind.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-all duration-300 transform group-hover:scale-110"
-                  >
-                    <ExternalLinkIcon className="w-5 h-5" />
-                  </Link>
-                </div>
-                
-                <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-blue-400 transition-colors duration-300">Inno Minds Spin Round</h3>
-                <p className="text-gray-400 flex-grow mb-8">
-                  Anime-inspired live quiz event system. Features a host control panel for team registration & rounds setup, and a stage dashboard with difficulty wheels and audio-visual cues.
-                </p>
-                
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">HTML5</span>
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">Vanilla CSS</span>
-                  <span className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-300 border border-white/5">JavaScript</span>
-                </div>
-              </div>
-              
-              {/* Hover Glow Effect */}
-              <div className="absolute -bottom-2 -right-2 w-32 h-32 bg-blue-500/20 blur-[50px] group-hover:bg-blue-500/40 transition-colors duration-500"></div>
-            </motion.div>
-
+              </motion.article>
+            ))}
           </div>
         </div>
       </section>
@@ -465,7 +454,7 @@ export default function Home() {
                 <div>
                   <h3 className="text-xl font-bold text-white mb-2 group-hover:text-violet-400 transition-colors duration-300">1. Analyze</h3>
                   <p className="text-gray-400">
-                    I study a reference site or what's already working for similar local businesses to understand the structure and design patterns.
+                    I study a reference site or what&apos;s already working for similar local businesses to understand the structure and design patterns.
                   </p>
                 </div>
               </motion.div>
@@ -564,12 +553,12 @@ export default function Home() {
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
             <h2 className="text-4xl sm:text-6xl font-bold tracking-tight mb-6">
-              Let's build something <br />
+              Let&apos;s build something <br />
               <span className="gradient-text">extraordinary.</span>
             </h2>
             
             <p className="text-gray-400 text-lg sm:text-xl max-w-xl mx-auto mb-12">
-              Whether you need a complete website overhaul or a high-performance web app from scratch, I'm ready to help you win local and scale global.
+              Whether you need a complete website overhaul or a high-performance web app from scratch, I&apos;m ready to help you win local and scale global.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
