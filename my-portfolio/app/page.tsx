@@ -392,8 +392,8 @@ export default function Home() {
                   ))}
                 </div>
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-white/10 pt-5 text-sm font-semibold">
-                  <Link href={project.website} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-2 ${project.color} hover:text-white`}>
-                    View website <ExternalLinkIcon className="h-4 w-4" />
+                  <Link href={project.website} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${project.name} at ${new URL(project.website).hostname}`} className={`inline-flex items-center gap-2 break-all ${project.color} hover:text-white`}>
+                    {new URL(project.website).hostname} <ExternalLinkIcon className="h-4 w-4 shrink-0" />
                   </Link>
                 </div>
               </motion.article>
